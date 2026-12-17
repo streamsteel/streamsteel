@@ -1,5 +1,9 @@
 # streamsteel
 
+- Gavin Hu
+- Nov, 1995
+- Full Stack Engineer
+
 Backend engineering with a focus on real-time systems and agent tooling.
 
 ## Tech stack
